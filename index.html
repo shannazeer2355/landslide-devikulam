@@ -34,7 +34,7 @@ img{max-width:100%;height:auto;display:block}
 <body>
 <style>
 html{scroll-behavior:smooth;scroll-padding-top:66px}
-nav.top{position:sticky;top:0;z-index:1000;background:#1d3b2a}
+nav.top{position:sticky;top:0;z-index:5000;background:#1d3b2a}
 nav.top .in{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px);display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:58px;flex-wrap:wrap}
 nav.top .brand{font:19px "DM Serif Display",Georgia,serif;color:#fff;text-decoration:none;white-space:nowrap}
 nav.top .links{display:flex;column-gap:26px;flex-wrap:wrap}
@@ -87,7 +87,7 @@ h1{font-family:"DM Serif Display",Georgia,serif;font-size:clamp(34px,4.8vw,56px)
 
 <style>
 .proj{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:8px}
-.mapbox{position:relative;border:1px solid #cfcac2;border-radius:6px;overflow:hidden;background:#e9e7e1}
+.mapbox{position:relative;isolation:isolate;z-index:0;border:1px solid #cfcac2;border-radius:6px;overflow:hidden;background:#e9e7e1}
 #map{height:min(72vh,640px);min-height:420px}
 .tools{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;padding:12px 14px;background:#fff;border-top:1px solid var(--rule);font:500 14.5px Montserrat,"Segoe UI",sans-serif}
 .tools label{display:flex;align-items:center;gap:7px;cursor:pointer;min-height:36px}
