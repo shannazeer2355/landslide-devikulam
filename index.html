@@ -45,7 +45,7 @@ nav.top .links a:hover,nav.top .links a.on{color:#fff;border-bottom-color:#8fd19
 </style>
 <nav class="top" aria-label="Sections"><div class="in">
  <a class="brand" href="#overview">Devikulam Landslide Study</a>
- <div class="links" id="links"><a href="#overview">Overview</a><a href="#map-section">Interactive map</a><a href="#results">Results</a><a href="#factors">Factors</a><a href="#method">Method</a><a href="#contact">Contact</a></div>
+ <div class="links" id="links"><a href="#overview">Overview</a><a href="#summary">Summary</a><a href="#map-section">Interactive map</a><a href="#results">Results</a><a href="#factors">Factors</a><a href="#method">Method</a><a href="#contact">Contact</a></div>
 </div></nav>
 
 <style>
@@ -85,6 +85,29 @@ h1{font-family:"DM Serif Display",Georgia,serif;font-size:clamp(34px,4.8vw,56px)
 </div>
 </header>
 
+<style>
+.sum{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.sum p{font-size:18px;line-height:1.65;max-width:70ch}
+.sum ul{margin:0;padding:0;list-style:none;border-top:2px solid var(--ink)}
+.sum li{padding:10px 0;border-bottom:1px solid var(--rule);font-size:16px}
+.sum li b{font-family:Montserrat,"Segoe UI",sans-serif;font-weight:600;color:var(--t3);display:block;font-size:14px}
+@media(max-width:760px){.sum{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="summary">
+<div class="wrap">
+  <h2>Summary</h2>
+  <div class="sum">
+    <p>Landslides are a recurring monsoon hazard in the Western Ghats of Kerala. This study maps landslide susceptibility for Devikulam taluk in Idukki district, about 1,118 km², using a frequency ratio model. Nine conditioning factors (slope, aspect, rainfall, lineament density, stream density, geomorphology, lithology, soil texture and land use / land cover) were compared with 234 landslides from the KSDMA inventory, and the summed ratios were divided into five classes by natural breaks. The high and very high classes cover 24.6% of the taluk but contain 84.8% of the mapped landslides, concentrated on the south-western slopes around Adimali. Built-up land, sandy clay loam soils and the 1,963–2,327 mm rainfall class show the strongest association with landslides. The map reaches a success-rate AUC of 0.86; testing it against landslides held out of the model is the next step.</p>
+    <ul>
+      <li><b>Study area</b>Devikulam taluk, Idukki, Kerala</li>
+      <li><b>Method</b>Frequency ratio, 9 factors, 5 classes</li>
+      <li><b>Data</b>234 KSDMA landslides, 30 m DEM, CHIRPS rainfall</li>
+      <li><b>Result</b>84.8% of landslides in 24.6% of the area</li>
+      <li><b>Validation</b>Success-rate AUC 0.86</li>
+    </ul>
+  </div>
+</div>
+</section>
 <style>
 .proj{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:8px}
 .mapbox{position:relative;isolation:isolate;z-index:0;border:1px solid #cfcac2;border-radius:6px;overflow:hidden;background:#e9e7e1}
